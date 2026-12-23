@@ -9,11 +9,11 @@ declare(strict_types=1);
 define('APP_NAME', 'Gaisha Graduate');
 define('BASE_PATH', '/stitch_Gaisha/stitch_comprehensive_product_design_brief');
 
-// Konfigurasi Database MySQL XAMPP
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'gaisha_graduate');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+// Konfigurasi Database MySQL InfinityFree
+define('DB_HOST', 'sql305.infinityfree.com');
+define('DB_NAME', 'if0_43709666_Gaisha');
+define('DB_USER', 'if0_43709666');
+define('DB_PASS', 'Keishangapak1');
 define('DB_CHARSET', 'utf8mb4');
 
 // Konfigurasi Pembayaran Bank Jago
