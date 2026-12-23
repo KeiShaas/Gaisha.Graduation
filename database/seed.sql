@@ -1,15 +1,14 @@
 -- Seed Data Gaisha Graduate Booking System
-USE `gaisha_graduate`;
 
 SET FOREIGN_KEY_CHECKS = 0;
-TRUNCATE TABLE `consultation_logs`;
-TRUNCATE TABLE `payment_confirmations`;
-TRUNCATE TABLE `booking_addons`;
-TRUNCATE TABLE `bookings`;
-TRUNCATE TABLE `schedule_slots`;
-TRUNCATE TABLE `addons`;
-TRUNCATE TABLE `packages`;
-TRUNCATE TABLE `users`;
+DELETE FROM `consultation_logs`;
+DELETE FROM `payment_confirmations`;
+DELETE FROM `booking_addons`;
+DELETE FROM `bookings`;
+DELETE FROM `schedule_slots`;
+DELETE FROM `addons`;
+DELETE FROM `packages`;
+DELETE FROM `users`;
 SET FOREIGN_KEY_CHECKS = 1;
 
 INSERT INTO `users` (`id`, `name`, `email`, `password_hash`, `role`, `whatsapp`) VALUES

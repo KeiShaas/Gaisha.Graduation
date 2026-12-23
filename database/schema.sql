@@ -1,13 +1,6 @@
 -- Schema Database Gaisha Graduate Booking System
 -- Charset: utf8mb4
 
-DROP DATABASE IF EXISTS `gaisha_graduate`;
-CREATE DATABASE `gaisha_graduate`
-  CHARACTER SET utf8mb4
-  COLLATE utf8mb4_unicode_ci;
-
-USE `gaisha_graduate`;
-
 CREATE TABLE IF NOT EXISTS `users` (
   `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,
   `name` VARCHAR(100) NOT NULL,

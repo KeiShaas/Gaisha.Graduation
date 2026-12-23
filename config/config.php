@@ -7,7 +7,7 @@ declare(strict_types=1);
  */
 
 define('APP_NAME', 'Gaisha Graduate');
-define('BASE_PATH', '/stitch_Gaisha/stitch_comprehensive_product_design_brief');
+define('BASE_PATH', '');
 
 // Konfigurasi Database MySQL InfinityFree
 define('DB_HOST', 'sql305.infinityfree.com');
